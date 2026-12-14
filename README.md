@@ -9,7 +9,7 @@ Procedural PIL illustration: a tiny earnest kitchen robot, flour-dusted and squi
 ## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.png (1024x1024); set MAKEFUN_OUTPUT_DIR or LOAF_VARIANT=A-D
+python3 main.py   # pure stdlib, writes /output/entry.png (1024x1024), no Pillow needed; set MAKEFUN_OUTPUT_DIR or LOAF_VARIANT=A-D
 ```
 
 ---
